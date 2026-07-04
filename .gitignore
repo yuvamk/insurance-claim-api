@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+
+# Database file
+insurance.db
+
+# Python Caches
+__pycache__/
+.pytest_cache/
+
+# OS Files
+.DS_Store
+
+# Submission Archive
+assignment_submission.zip
